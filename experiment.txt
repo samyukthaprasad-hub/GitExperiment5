@@ -1,3 +1,3 @@
 Initial Content
-Remote change 1
-Remote change 2
+Changes from teammate
+Your local changes
